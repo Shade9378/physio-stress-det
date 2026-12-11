@@ -1,5 +1,7 @@
 # Technical details
 
+[![Project Overview](https://img.shields.io/badge/Project%20Overview-222222?style=for-the-badge)](https://shade9378.github.io/personal-website/projects/physio-stress-det/)
+
 [Setup](../README.md#build-and-run) | [Training results](training_results.md)
 
 ## App

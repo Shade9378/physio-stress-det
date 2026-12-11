@@ -1,8 +1,8 @@
 # Wear OS App for Stress Detection
 
-Native Wear OS app for stress detection using physiological and motion signals with local machine learning inference.
-
 [![Project Overview](https://img.shields.io/badge/Project%20Overview-222222?style=for-the-badge)](https://shade9378.github.io/personal-website/projects/physio-stress-det/)
+
+Native Wear OS app for stress detection using physiological and motion signals with local machine learning inference.
 
 [Technical details](outputs/technical_details.md) | [Training results](outputs/training_results.md)
 
