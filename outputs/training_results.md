@@ -1,6 +1,6 @@
 # Training results
 
-Project overview: [Wear OS Stress Detection](https://shade9378.github.io/personal-website/projects/physio-stress-det/)
+Project overview: https://shade9378.github.io/personal-website/projects/physio-stress-det/
 
 [Technical details](technical_details.md) | [Setup](../README.md#build-and-run)
 
